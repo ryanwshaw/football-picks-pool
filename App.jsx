@@ -255,9 +255,29 @@ const WEEKS = {
       { id: 16, away: "Panthers", home: "Buccaneers", spread: "TB -2.5", day: "Mon 11/30", time: "8:15 PM", tv: "ESPN" },
     ],
   },
+  13: {
+    label: "Week 13",
+    startDate: "2026-12-03",
+    games: [
+      { id: 1, away: "Chiefs", home: "Rams", spread: "KC -1.5", day: "Thu 12/3", time: "8:15 PM", tv: "Prime" },
+      { id: 2, away: "49ers", home: "Giants", spread: "SF -5.5", day: "Sun 12/6", time: "1:00 PM", tv: "FOX" },
+      { id: 3, away: "Bengals", home: "Browns", spread: "CIN -8.5", day: "Sun 12/6", time: "1:00 PM", tv: "CBS" },
+      { id: 4, away: "Chargers", home: "Buccaneers", spread: "TB -6.5", day: "Sun 12/6", time: "1:00 PM", tv: "CBS" },
+      { id: 5, away: "Commanders", home: "Titans", spread: "WAS -5.5", day: "Sun 12/6", time: "1:00 PM", tv: "CBS" },
+      { id: 6, away: "Jaguars", home: "Bears", spread: "CHI -3.5", day: "Sun 12/6", time: "1:00 PM", tv: "FOX" },
+      { id: 7, away: "Lions", home: "Falcons", spread: "DET -4.5", day: "Sun 12/6", time: "1:00 PM", tv: "CBS" },
+      { id: 8, away: "Packers", home: "Saints", spread: "GB -6.5", day: "Sun 12/6", time: "1:00 PM", tv: "FOX" },
+      { id: 9, away: "Dolphins", home: "Broncos", spread: "DEN -15.5", day: "Sun 12/6", time: "4:05 PM", tv: "FOX" },
+      { id: 10, away: "Eagles", home: "Cardinals", spread: "PHI -3.5", day: "Sun 12/6", time: "4:05 PM", tv: "FOX" },
+      { id: 11, away: "Bills", home: "Patriots", spread: "BUF -10", day: "Sun 12/6", time: "4:25 PM", tv: "CBS" },
+      { id: 12, away: "Panthers", home: "Vikings", spread: "MIN -5.5", day: "Sun 12/6", time: "4:25 PM", tv: "CBS" },
+      { id: 13, away: "Texans", home: "Steelers", spread: "HOU -3", day: "Sun 12/6", time: "8:20 PM", tv: "NBC" },
+      { id: 14, away: "Cowboys", home: "Seahawks", spread: "SEA -6.5", day: "Mon 12/7", time: "8:15 PM", tv: "ESPN/ABC" },
+    ],
+  },
 };
 
-for (let w = 13; w <= 18; w++) {
+for (let w = 14; w <= 18; w++) {
   WEEKS[w] = { label: `Week ${w}`, startDate: null, games: [] };
 }
 
