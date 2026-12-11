@@ -275,9 +275,30 @@ const WEEKS = {
       { id: 14, away: "Cowboys", home: "Seahawks", spread: "SEA -6.5", day: "Mon 12/7", time: "8:15 PM", tv: "ESPN/ABC" },
     ],
   },
+  14: {
+    label: "Week 14",
+    startDate: "2026-12-10",
+    games: [
+      { id: 1, away: "Vikings", home: "Patriots", spread: "MIN -5.5", day: "Thu 12/10", time: "8:15 PM", tv: "Prime" },
+      { id: 2, away: "Falcons", home: "Browns", spread: "CLE -4.5", day: "Sun 12/13", time: "1:00 PM", tv: "FOX" },
+      { id: 3, away: "Bears", home: "Dolphins", spread: "CHI -17.5", day: "Sun 12/13", time: "1:00 PM", tv: "FOX" },
+      { id: 4, away: "Broncos", home: "Jets", spread: "DEN -2.5", day: "Sun 12/13", time: "1:00 PM", tv: "CBS" },
+      { id: 5, away: "Texans", home: "Commanders", spread: "HOU -3.5", day: "Sun 12/13", time: "1:00 PM", tv: "CBS" },
+      { id: 6, away: "Colts", home: "Eagles", spread: "PHI -3.5", day: "Sun 12/13", time: "1:00 PM", tv: "CBS" },
+      { id: 7, away: "Chiefs", home: "Bengals", spread: "KC -2.5", day: "Sun 12/13", time: "1:00 PM", tv: "CBS" },
+      { id: 8, away: "Saints", home: "Panthers", spread: "CAR -5.5", day: "Sun 12/13", time: "1:00 PM", tv: "FOX" },
+      { id: 9, away: "Buccaneers", home: "Ravens", spread: "BAL -2.5", day: "Sun 12/13", time: "1:00 PM", tv: "FOX" },
+      { id: 10, away: "Titans", home: "Lions", spread: "DET -8.5", day: "Sun 12/13", time: "1:00 PM", tv: "FOX" },
+      { id: 11, away: "Chargers", home: "Raiders", spread: "LV -3.5", day: "Sun 12/13", time: "4:05 PM", tv: "CBS" },
+      { id: 12, away: "Rams", home: "49ers", spread: "SF -5.5", day: "Sun 12/13", time: "4:25 PM", tv: "FOX" },
+      { id: 13, away: "Giants", home: "Seahawks", spread: "SEA -6.5", day: "Sun 12/13", time: "4:25 PM", tv: "FOX" },
+      { id: 14, away: "Bills", home: "Packers", spread: "BUF -2.5", day: "Sun 12/13", time: "8:20 PM", tv: "NBC" },
+      { id: 15, away: "Steelers", home: "Jaguars", spread: "JAX -6.5", day: "Mon 12/14", time: "8:15 PM", tv: "ESPN" },
+    ],
+  },
 };
 
-for (let w = 14; w <= 18; w++) {
+for (let w = 15; w <= 18; w++) {
   WEEKS[w] = { label: `Week ${w}`, startDate: null, games: [] };
 }
 
